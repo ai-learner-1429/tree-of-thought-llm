@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools >= 61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tree-of-thoughts-llm"
+version = "0.1.0"
+description = 'A fork of Tree of Thoughts with support on local LLMs via vLLM'
+readme = "README.md"
+requires-python = ">= 3.12"
+dependencies = [
+    "backoff>=2.2.1",
+    "numpy~=2.2",
+    "openai>=2.2.0",
+    "pandas>=2.3.3",
+    "sympy>=1.14.0",
+    "torch>=2.8.0",
+    "vllm>=0.11.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]  # list of folders that contain the packages (["."] by default)
+
+[tool.uv]
+dev-dependencies = [
+    "ipykernel",
+    "ipywidgets",
+]
